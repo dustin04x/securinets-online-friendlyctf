@@ -1,0 +1,16 @@
+Prime Time — Generation Report
+================================
+
+Prime bit length: 512 bits
+Modulus n1 bit length: 1024 bits
+Modulus n2 bit length: 1024 bits
+Public exponent e: 65537
+
+Participant artifacts:
+  dist/public_keys.txt  SHA-256: 8c99720a3cbf9941b21d54fc57a4234fe9c59de02f700ad3539cd38f0bb037a7
+  dist/ciphertext.txt   SHA-256: 02d6b11993be14a6dc550e48ffbda74a9f1e420b25c3d28235dc055c83efdcdf
+
+Validation results:
+  Shared prime relationship verified: gcd(n1, n2) == p
+  RSA roundtrip verified: decrypt(encrypt(flag)) == flag
+  Flag integer < n1: True

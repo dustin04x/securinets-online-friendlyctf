@@ -1,0 +1,23 @@
+# Generated artifacts
+dist/deployment.tar
+
+# Docker
+.dockerignore
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.coverage
+htmlcov/
+.env
+.venv/
+venv/
+
+# Build
+build/generation-report.txt
+
+# OS
+.DS_Store
+Thumbs.db

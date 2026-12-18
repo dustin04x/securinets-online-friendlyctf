@@ -1,0 +1,25 @@
+# Python virtual environment for Stereo Madness challenge setup.
+# Do not commit this directory.
+
+__pycache__/
+*.pyc
+*.pyo
+
+# Build / diagnostic artifacts (private)
+build/
+dist/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Pytest cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environments
+venv/
+.env/

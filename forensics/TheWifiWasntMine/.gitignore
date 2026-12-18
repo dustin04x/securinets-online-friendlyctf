@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+dist/incident.pcapng
+build/generation-report.txt
+.DS_Store

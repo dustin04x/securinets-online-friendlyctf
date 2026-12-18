@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+build/
+dist/
+src/generated_blob.h
+src/*.o
+.env
+.venv/
+venv/
